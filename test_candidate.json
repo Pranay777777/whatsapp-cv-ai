@@ -1,0 +1,6 @@
+﻿{
+  "name": "Test User", 
+  "email": "testuser123@example.com",
+  "phone": "+1122334455",
+  "resume_text": "Test resume content"
+}
